@@ -1,0 +1,14 @@
+ 
+# IDE configuration
+.idea/
+*.iml
+
+# macOS files
+.DS_Store
+
+# Environment variables
+.env
+.env.*
+
+# Build artifacts
+target/
